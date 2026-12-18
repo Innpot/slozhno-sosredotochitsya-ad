@@ -1,3 +1,31 @@
 :root.theme-dark {
   color-scheme: dark;
+  --background: #000028;
+  --background-image: url('../images/cover-image-dark.png');
+  --text: #f1b2ce;
+  --heading: #ff0070;
+  --accent: #ff0070;
+  --highlight-text: #000028;
+  --title: #db00ff;
+  --title-shadow: #ff0070;
+  --footer-shadow: #ff0070;
+  --button-hover: rgb(255 0 112 / 40%);
+  --record-display: flex;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.theme-light) {
+    color-scheme: dark;
+    --background: #000028;
+    --background-image: url('../images/cover-image-dark.png');
+    --text: #f1b2ce;
+    --heading: #ff0070;
+    --accent: #ff0070;
+    --highlight-text: #000028;
+    --title: #db00ff;
+    --title-shadow: #ff0070;
+    --footer-shadow: #ff0070;
+    --button-hover: rgb(255 0 112 / 40%);
+    --record-display: flex;
+  }
 }
